@@ -1,0 +1,92 @@
+AUDIOLIVRO STUDIO — SONORIZAÇÃO DE UMA NARRAÇÃO PRONTA
+======================================================
+
+O que esta versão faz
+--------------------
+- Recebe um áudio que JÁ contém a narração. MP3 é o formato recomendado para
+  audiolivros longos (1 a 10 horas), pois ocupa muito menos espaço que WAV.
+- Também aceita WAV, M4A, FLAC, OGG e AAC.
+- NÃO transforma texto em voz e NÃO substitui a narração original.
+- Transcreve o áudio localmente usando faster-whisper (Whisper).
+- Analisa os trechos reconhecidos e estima climas simples: calma, suspense,
+  melancolia, ação e alegria.
+- Acrescenta uma trilha instrumental ambiente sintetizada pelo próprio código.
+- Acrescenta efeitos sintetizados de chuva, vento, trovão, porta, passos, sino
+  e impacto nos momentos em que as palavras relacionadas forem reconhecidas.
+- Processa a mixagem em blocos para não carregar o audiolivro inteiro na RAM.
+
+Importação e exportação MP3
+---------------------------
+- O campo de upload aceita MP3 explicitamente; MP3 aparece como formato recomendado.
+- O resultado final é MP3 por padrão, codificado diretamente a partir dos blocos
+  processados. O programa não cria um WAV temporário gigante durante a exportação.
+- Você pode escolher 96 kbps (arquivo menor), 128 kbps (recomendado) ou
+  192 kbps (maior qualidade).
+- Também existe a opção WAV PCM 16-bit, sem compressão, caso prefira.
+- Estimativa do tamanho do MP3 final:
+    96 kbps:  cerca de 43 MB por hora; 10 horas ≈ 432 MB.
+    128 kbps: cerca de 58 MB por hora; 10 horas ≈ 576 MB.
+    192 kbps: cerca de 86 MB por hora; 10 horas ≈ 864 MB.
+  Os valores são aproximados e podem variar um pouco por metadados e codificação.
+- O limite de upload da interface local foi configurado para 5 GB por arquivo.
+
+Importante sobre a análise
+--------------------------
+A transcrição é feita por um modelo de reconhecimento de fala. A escolha dos efeitos
+usa palavras-chave e a seleção de clima musical usa regras simples; não é uma compreensão
+humana completa da história. Por isso, pode haver falsos positivos ou cenas que não sejam
+identificadas. Os efeitos/trilha são sons sintetizados, não gravações realistas.
+
+Requisitos
+----------
+- Python 3.11 recomendado.
+- Espaço em disco e memória RAM para o modelo Whisper e para o resultado final.
+- Internet na primeira execução para instalar pacotes e baixar o modelo escolhido.
+- Depois do download do modelo, o processamento é local e não usa API paga.
+
+Instalação no Windows
+---------------------
+1. Extraia esta pasta.
+2. Abra o Prompt de Comando ou PowerShell dentro da pasta.
+3. Crie e ative um ambiente virtual:
+
+   py -3.11 -m venv .venv
+   .venv\Scripts\activate
+
+4. Instale as dependências (inclui FFmpeg empacotado para exportar MP3):
+
+   python -m pip install --upgrade pip
+   pip install -r requirements.txt
+
+5. Inicie o programa:
+
+   python audiolivro_studio.py
+
+6. O navegador abrirá em http://127.0.0.1:7860.
+   Envie preferencialmente seu MP3 e clique em "Analisar áudio e adicionar sonorização".
+
+Instalação no Linux (Ubuntu/Debian)
+-----------------------------------
+   sudo apt update
+   sudo apt install python3.11 python3.11-venv
+   python3.11 -m venv .venv
+   source .venv/bin/activate
+   python -m pip install --upgrade pip
+   pip install -r requirements.txt
+   python audiolivro_studio.py
+
+Modelos de transcrição
+----------------------
+- Base: menor e mais rápido; recomendado para testar.
+- Small: costuma reconhecer melhor, mas usa mais memória e demora mais.
+O modelo selecionado é baixado automaticamente na primeira execução.
+
+Observações
+-----------
+- O áudio original é a base da mixagem. Música e efeitos são adicionados em volume
+  controlável pela interface.
+- A saída MP3 é comprimida e ocupa menos espaço que WAV. Como o MP3 é um formato
+  com perdas, exportar um MP3 de entrada para MP3 pode reduzir ligeiramente a qualidade;
+  para evitar uma segunda compressão, escolha WAV (mas o arquivo será muito maior).
+- O programa não extrai nem usa músicas/efeitos de terceiros: cria sons simples por síntese.
+- Use apenas narrações e livros que você tenha direito de processar.

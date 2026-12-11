@@ -1,0 +1,40 @@
+
+# Ambiente virtual Python
+.venv/
+venv/
+env/
+
+# Cache e arquivos temporários
+__pycache__/
+*.py[cod]
+*.tmp
+*.temp
+
+# Arquivos de áudio e resultados
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.ogg
+*.aac
+
+# Pastas de processamento
+logs/*
+!logs/.gitkeep
+
+audiolivros_sonorizados/*
+!audiolivros_sonorizados/.gitkeep
+
+# Trilhas pessoais ou licenciadas
+trilhas_personalizadas/*
+!trilhas_personalizadas/README.md
+
+# Configurações locais
+.env
+.env.*
+.vscode/
+.idea/
+
+# Sistema operacional
+Thumbs.db
+.DS_Store

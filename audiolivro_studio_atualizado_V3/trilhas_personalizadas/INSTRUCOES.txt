@@ -1,0 +1,23 @@
+TRILHAS PERSONALIZADAS
+
+Coloque nesta pasta arquivos de música ambiente que você tenha direito de usar.
+Use WAV ou FLAC para melhor compatibilidade. O programa aceita também outros
+formatos reconhecidos pelo libsndfile instalado no seu sistema.
+
+Nomeie as faixas por clima:
+  calm.wav      - exploração, tranquilidade, lugares seguros
+  suspense.wav  - mistério, perigo, tensão
+  sad.wav       - momentos tristes ou melancólicos
+  action.wav   - batalhas, perseguições, ação
+  happy.wav    - momentos alegres
+  neutral.wav  - clima neutro
+  default.wav  - faixa geral, usada quando não houver faixa para o clima
+
+As faixas são repetidas em loop durante o audiolivro. O programa faz transições
+por blocos quando o clima detectado muda. Mantenha volume moderado para não
+encobrir a narração.
+
+IMPORTANTE: não inclua nem distribua trilhas comerciais de filmes sem licença.
+O Audiolivro Studio não baixa, extrai ou desbloqueia músicas de filmes. Você pode
+apontar a interface para outra pasta onde estejam arquivos licenciados ou de sua
+propriedade.

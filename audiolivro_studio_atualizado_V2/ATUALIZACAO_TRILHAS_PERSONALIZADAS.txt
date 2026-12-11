@@ -1,0 +1,11 @@
+ATUALIZAÇÃO — TRILHAS PERSONALIZADAS
+
+Agora é possível usar arquivos de música próprios/licenciados como música de fundo.
+Na interface, informe a pasta que contém as faixas. O programa escolhe a faixa pelo
+clima identificado na narração e repete o áudio em loop quando necessário.
+
+Nomes reconhecidos: calm, suspense, sad, action, happy, neutral e default.
+Consulte trilhas_personalizadas/INSTRUCOES.txt para detalhes.
+
+Sem faixas válidas, o programa mantém o comportamento anterior e gera uma música
+ambiente sintetizada. Não há download ou extração automática de trilhas comerciais.

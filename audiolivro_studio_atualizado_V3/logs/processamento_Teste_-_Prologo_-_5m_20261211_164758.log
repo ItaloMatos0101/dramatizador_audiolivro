@@ -1,0 +1,8 @@
+[16:47:58] [INFO] Sessão de processamento iniciada. Os registros completos serão salvos neste arquivo de log.
+[16:47:58] [INFO] Iniciando processamento de: Teste - Prologo - 5m.mp3
+[16:47:58] [INFO] Arquivo de entrada: MP3, 11.5 MB.
+[16:47:58] [INFO] Configurações: Whisper small; idioma Português; música 35%; efeitos 95%; saída MP3.
+[16:47:58] [INFO] Pasta de trilhas personalizadas: C:\Users\TI - CDL\Documents\Projeto CDL\dramatizador-audiolivro\audiolivro_studio_atualizado_V3\trilhas_personalizadas.
+[16:47:58] [PROGRESS] 2% — Validando arquivo de áudio
+[16:47:58] [PROGRESS] 6% — Carregando reconhecimento de fala local
+[16:47:58] [INFO] Carregando o modelo Whisper small. Na primeira execução, os arquivos do modelo podem ser baixados.

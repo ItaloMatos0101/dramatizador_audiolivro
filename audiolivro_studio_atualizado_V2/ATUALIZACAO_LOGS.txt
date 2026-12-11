@@ -1,0 +1,10 @@
+ATUALIZAÇÃO — PAINEL DE LOGS E PROGRESSO
+
+- Adicionado painel de progresso geral com percentual e etapa atual.
+- Adicionado contador de tempo decorrido e estimativa aproximada de tempo restante.
+- Adicionado log de atividades atualizado durante a execução.
+- Adicionados registros INFO, SUCCESS, PROGRESS e ERROR.
+- Adicionado salvamento de um arquivo .log completo por execução na pasta logs/.
+- Adicionado campo para abrir/baixar o .log pela interface.
+- O relatório final agora inclui tempo total e tamanho do arquivo exportado.
+- Mantido o processamento em blocos e a preservação da narração original.
