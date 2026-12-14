@@ -1,0 +1,125 @@
+AUDIOLIVRO STUDIO — SONORIZAÇÃO DE UMA NARRAÇÃO PRONTA
+======================================================
+
+O QUE ESTA VERSÃO FAZ
+---------------------
+- Recebe um áudio que JÁ contém a narração. MP3 é recomendado para audiolivros
+  longos (1 a 10 horas), pois ocupa menos espaço que WAV.
+- Também aceita WAV, M4A, FLAC, OGG e AAC.
+- NÃO transforma texto em voz e NÃO substitui a narração original.
+- Transcreve o áudio localmente usando faster-whisper (Whisper).
+- Analisa os trechos reconhecidos e estima climas simples: calma, suspense,
+  melancolia, ação e alegria.
+- Acrescenta uma trilha instrumental ambiente sintetizada pelo próprio código.
+- Acrescenta efeitos sintetizados de chuva, vento, trovão, porta, passos, sino
+  e impacto nos momentos em que palavras relacionadas forem reconhecidas.
+- Processa a mixagem em blocos para não carregar o audiolivro inteiro na RAM.
+
+NOVIDADE: MONITORAMENTO E LOGS EM TEMPO REAL
+--------------------------------------------
+Durante a análise e a sonorização, a interface mostra:
+- Barra de progresso geral e percentual concluído.
+- Etapa atual: carregamento, transcrição, identificação de cenas, mixagem,
+  validação e exportação.
+- Tempo decorrido e estimativa aproximada de tempo restante.
+- Mensagens de atividade, progresso, conclusão e erros.
+- Relatório final com duração processada, tempo total, efeitos identificados,
+  formato, bitrate e tamanho do arquivo produzido.
+
+Cada execução cria automaticamente um arquivo de log na pasta "logs". O arquivo
+registra o histórico completo, incluindo mensagens de progresso e detalhes de erro.
+O painel mostra até as 500 mensagens mais recentes para permanecer responsivo; o
+arquivo .log não sofre esse limite. Ao terminar, use o campo "Arquivo de log
+completo (.log)" na interface para abrir/salvar o registro daquela execução.
+
+A estimativa de tempo restante é aproximada. Ela é calculada com base no progresso
+conhecido das etapas e pode variar conforme o tamanho do arquivo, o processador,
+a velocidade do disco e o modelo Whisper escolhido.
+
+
+MIXAGEM INTELIGENTE DE VOLUME
+-----------------------------
+- A narração original permanece como base e não recebe ajuste automático de ganho.
+- A música ambiente é reduzida gradualmente quando o nível da fala aumenta e
+  retorna suavemente nos intervalos/silêncios (ducking automático).
+- Os efeitos sonoros também recebem uma redução leve durante a fala, para evitar
+  que palavras importantes sejam encobertas.
+- Os controles da interface definem o volume máximo/base da música e o volume
+  base dos efeitos; o ajuste dinâmico é aplicado automaticamente durante a mixagem.
+- Um limitador de segurança reduz a soma somente quando ela ultrapassa o limite
+  digital, evitando clipping. Em situações extremas, isso pode reduzir brevemente
+  o conjunto do áudio, inclusive a narração.
+- O detector usa o nível do áudio original como estimativa de presença de voz;
+  ruídos altos na gravação podem ser interpretados como fala. Faça uma escuta final.
+
+IMPORTAÇÃO E EXPORTAÇÃO MP3
+---------------------------
+- O campo de upload aceita MP3 explicitamente; MP3 é o formato recomendado.
+- O resultado final é MP3 por padrão, codificado diretamente a partir dos blocos
+  processados. O programa não cria um WAV temporário gigante durante a exportação.
+- Você pode escolher 96 kbps (arquivo menor), 128 kbps (recomendado) ou
+  192 kbps (maior qualidade).
+- Também existe a opção WAV PCM 16-bit, sem compressão.
+- Estimativa do tamanho do MP3 final:
+    96 kbps:  cerca de 43 MB por hora; 10 horas ≈ 432 MB.
+    128 kbps: cerca de 58 MB por hora; 10 horas ≈ 576 MB.
+    192 kbps: cerca de 86 MB por hora; 10 horas ≈ 864 MB.
+  Os valores são aproximados e podem variar com metadados e codificação.
+- O limite de upload da interface local está configurado para 5 GB por arquivo.
+
+REQUISITOS
+----------
+- Python 3.11 recomendado.
+- Espaço em disco e memória RAM para o modelo Whisper e para o resultado final.
+- Internet na primeira instalação e no primeiro download do modelo selecionado.
+- Depois do download do modelo, o processamento de áudio é local e não usa API paga.
+
+INSTALAÇÃO NO WINDOWS
+--------------------
+1. Extraia o ZIP para uma pasta local.
+2. Abra o Prompt de Comando ou PowerShell dentro da pasta extraída.
+3. Crie e ative um ambiente virtual:
+
+   py -3.11 -m venv .venv
+   .venv\Scripts\activate
+
+4. Atualize o pip e instale as dependências:
+
+   python -m pip install --upgrade pip
+   pip install -r requirements.txt
+
+5. Inicie o programa:
+
+   python audiolivro_studio.py
+
+6. Abra http://127.0.0.1:7860 no navegador, envie o áudio e clique em
+   "Analisar áudio e adicionar sonorização".
+
+INSTALAÇÃO NO LINUX (UBUNTU/DEBIAN)
+----------------------------------
+   sudo apt update
+   sudo apt install python3.11 python3.11-venv
+   python3.11 -m venv .venv
+   source .venv/bin/activate
+   python -m pip install --upgrade pip
+   pip install -r requirements.txt
+   python audiolivro_studio.py
+
+MODELOS DE TRANSCRIÇÃO
+----------------------
+- Base: menor e mais rápido; recomendado para começar.
+- Small: costuma reconhecer melhor, mas usa mais memória e demora mais.
+O modelo selecionado é baixado automaticamente na primeira utilização.
+
+OBSERVAÇÕES
+-----------
+- O áudio original é a base da mixagem. Música e efeitos são adicionados em volume
+  controlável pela interface.
+- A saída MP3 é comprimida e ocupa menos espaço que WAV. Como MP3 é um formato com
+  perdas, exportar um MP3 de entrada para MP3 pode reduzir ligeiramente a qualidade;
+  para evitar uma segunda compressão, escolha WAV (o arquivo será muito maior).
+- O programa não extrai nem usa músicas/efeitos de terceiros: cria sons simples por
+  síntese. Eles não são gravações realistas.
+- A transcrição e a seleção de efeitos dependem de reconhecimento de fala e regras
+  de palavras-chave; podem ocorrer falsos positivos ou cenas não identificadas.
+- Use apenas narrações e livros que você tenha direito de processar.

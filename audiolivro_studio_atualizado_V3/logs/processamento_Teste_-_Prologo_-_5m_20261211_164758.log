@@ -6,3 +6,107 @@
 [16:47:58] [PROGRESS] 2% — Validando arquivo de áudio
 [16:47:58] [PROGRESS] 6% — Carregando reconhecimento de fala local
 [16:47:58] [INFO] Carregando o modelo Whisper small. Na primeira execução, os arquivos do modelo podem ser baixados.
+[16:51:39] [SUCCESS] Modelo Whisper small carregado e pronto.
+[16:51:55] [PROGRESS] 9% — Analisando e transcrevendo a narração
+[16:51:55] [INFO] Transcrição: aproximadamente 4% do áudio analisado (00:14 de 05:00).
+[16:51:55] [PROGRESS] 10% — Analisando e transcrevendo a narração
+[16:52:09] [PROGRESS] 11% — Analisando e transcrevendo a narração
+[16:52:09] [INFO] Transcrição: aproximadamente 11% do áudio analisado (00:35 de 05:00).
+[16:52:09] [PROGRESS] 13% — Analisando e transcrevendo a narração
+[16:52:25] [PROGRESS] 13% — Analisando e transcrevendo a narração
+[16:52:25] [INFO] Transcrição: aproximadamente 20% do áudio analisado (01:00 de 05:00).
+[16:52:25] [PROGRESS] 15% — Analisando e transcrevendo a narração
+[16:52:41] [PROGRESS] 15% — Analisando e transcrevendo a narração
+[16:52:41] [INFO] Transcrição: aproximadamente 30% do áudio analisado (01:32 de 05:00).
+[16:52:41] [PROGRESS] 17% — Analisando e transcrevendo a narração
+[16:52:57] [PROGRESS] 18% — Analisando e transcrevendo a narração
+[16:52:57] [PROGRESS] 19% — Analisando e transcrevendo a narração
+[16:52:57] [INFO] Transcrição: aproximadamente 41% do áudio analisado (02:04 de 05:00).
+[16:53:15] [PROGRESS] 20% — Analisando e transcrevendo a narração
+[16:53:15] [PROGRESS] 21% — Analisando e transcrevendo a narração
+[16:53:33] [PROGRESS] 22% — Analisando e transcrevendo a narração
+[16:53:33] [INFO] Transcrição: aproximadamente 52% do áudio analisado (02:39 de 05:00).
+[16:53:33] [PROGRESS] 23% — Analisando e transcrevendo a narração
+[16:53:50] [PROGRESS] 24% — Analisando e transcrevendo a narração
+[16:53:50] [INFO] Transcrição: aproximadamente 61% do áudio analisado (03:04 de 05:00).
+[16:53:50] [PROGRESS] 25% — Analisando e transcrevendo a narração
+[16:54:08] [PROGRESS] 26% — Analisando e transcrevendo a narração
+[16:54:08] [INFO] Transcrição: aproximadamente 70% do áudio analisado (03:31 de 05:00).
+[16:54:08] [PROGRESS] 28% — Analisando e transcrevendo a narração
+[16:54:22] [PROGRESS] 29% — Analisando e transcrevendo a narração
+[16:54:22] [INFO] Transcrição: aproximadamente 80% do áudio analisado (04:01 de 05:00).
+[16:54:22] [PROGRESS] 30% — Analisando e transcrevendo a narração
+[16:54:41] [PROGRESS] 31% — Analisando e transcrevendo a narração
+[16:54:41] [INFO] Transcrição: aproximadamente 91% do áudio analisado (04:35 de 05:00).
+[16:54:41] [PROGRESS] 33% — Analisando e transcrevendo a narração
+[16:54:55] [PROGRESS] 33% — Analisando e transcrevendo a narração
+[16:54:55] [INFO] Transcrição: aproximadamente 100% do áudio analisado (05:01 de 05:00).
+[16:54:55] [SUCCESS] Transcrição concluída. Duração reconhecida: 05:00; 35 segmentos de fala.
+[16:54:55] [PROGRESS] 36% — Identificando cenas e oportunidades de efeitos
+[16:54:55] [INFO] Lendo propriedades técnicas do áudio para preparar a mixagem.
+[16:54:55] [INFO] Áudio decodificado: 44100 Hz, 2 canal(is).
+[16:54:55] [SUCCESS] Análise de cenas concluída: 0 evento(s) de efeito identificados e 2 ponto(s) de mudança musical.
+[16:54:55] [PROGRESS] 40% — Mixando a trilha com a narração original
+[16:54:55] [INFO] Iniciando mixagem em blocos. A narração original será preservada.
+[16:55:12] [PROGRESS] 40% — Adicionando trilha e efeitos
+[16:55:12] [PROGRESS] 41% — Adicionando trilha e efeitos
+[16:55:12] [PROGRESS] 42% — Adicionando trilha e efeitos
+[16:55:12] [PROGRESS] 43% — Adicionando trilha e efeitos
+[16:55:12] [PROGRESS] 44% — Adicionando trilha e efeitos
+[16:55:12] [PROGRESS] 45% — Adicionando trilha e efeitos
+[16:55:12] [PROGRESS] 46% — Adicionando trilha e efeitos
+[16:55:13] [PROGRESS] 47% — Adicionando trilha e efeitos
+[16:55:13] [PROGRESS] 48% — Adicionando trilha e efeitos
+[16:55:13] [PROGRESS] 49% — Adicionando trilha e efeitos
+[16:55:13] [PROGRESS] 50% — Adicionando trilha e efeitos
+[16:55:13] [PROGRESS] 51% — Adicionando trilha e efeitos
+[16:55:13] [PROGRESS] 52% — Adicionando trilha e efeitos
+[16:55:13] [PROGRESS] 53% — Adicionando trilha e efeitos
+[16:55:14] [PROGRESS] 54% — Adicionando trilha e efeitos
+[16:55:14] [PROGRESS] 55% — Adicionando trilha e efeitos
+[16:55:14] [PROGRESS] 56% — Adicionando trilha e efeitos
+[16:55:14] [PROGRESS] 57% — Adicionando trilha e efeitos
+[16:55:14] [PROGRESS] 58% — Adicionando trilha e efeitos
+[16:55:14] [PROGRESS] 59% — Adicionando trilha e efeitos
+[16:55:14] [PROGRESS] 60% — Adicionando trilha e efeitos
+[16:55:14] [PROGRESS] 61% — Adicionando trilha e efeitos
+[16:55:14] [PROGRESS] 62% — Adicionando trilha e efeitos
+[16:55:15] [PROGRESS] 63% — Adicionando trilha e efeitos
+[16:55:15] [PROGRESS] 64% — Adicionando trilha e efeitos
+[16:55:15] [PROGRESS] 65% — Adicionando trilha e efeitos
+[16:55:15] [PROGRESS] 66% — Adicionando trilha e efeitos
+[16:55:15] [PROGRESS] 67% — Adicionando trilha e efeitos
+[16:55:16] [PROGRESS] 68% — Adicionando trilha e efeitos
+[16:55:16] [PROGRESS] 69% — Adicionando trilha e efeitos
+[16:55:16] [PROGRESS] 70% — Adicionando trilha e efeitos
+[16:55:16] [PROGRESS] 71% — Adicionando trilha e efeitos
+[16:55:17] [PROGRESS] 72% — Adicionando trilha e efeitos
+[16:55:17] [PROGRESS] 73% — Adicionando trilha e efeitos
+[16:55:17] [PROGRESS] 74% — Adicionando trilha e efeitos
+[16:55:17] [PROGRESS] 75% — Adicionando trilha e efeitos
+[16:55:18] [PROGRESS] 76% — Adicionando trilha e efeitos
+[16:55:18] [PROGRESS] 77% — Adicionando trilha e efeitos
+[16:55:18] [PROGRESS] 78% — Adicionando trilha e efeitos
+[16:55:18] [PROGRESS] 79% — Adicionando trilha e efeitos
+[16:55:19] [PROGRESS] 80% — Adicionando trilha e efeitos
+[16:55:19] [PROGRESS] 81% — Adicionando trilha e efeitos
+[16:55:19] [PROGRESS] 82% — Adicionando trilha e efeitos
+[16:55:19] [PROGRESS] 83% — Adicionando trilha e efeitos
+[16:55:20] [PROGRESS] 84% — Adicionando trilha e efeitos
+[16:55:20] [PROGRESS] 85% — Adicionando trilha e efeitos
+[16:55:20] [PROGRESS] 86% — Adicionando trilha e efeitos
+[16:55:20] [PROGRESS] 87% — Adicionando trilha e efeitos
+[16:55:21] [PROGRESS] 88% — Adicionando trilha e efeitos
+[16:55:21] [PROGRESS] 89% — Adicionando trilha e efeitos
+[16:55:21] [PROGRESS] 90% — Adicionando trilha e efeitos
+[16:55:21] [PROGRESS] 91% — Adicionando trilha e efeitos
+[16:55:22] [PROGRESS] 92% — Adicionando trilha e efeitos
+[16:55:22] [PROGRESS] 93% — Adicionando trilha e efeitos
+[16:55:22] [PROGRESS] 94% — Adicionando trilha e efeitos
+[16:55:22] [PROGRESS] 95% — Adicionando trilha e efeitos
+[16:55:23] [PROGRESS] 96% — Adicionando trilha e efeitos
+[16:55:23] [PROGRESS] 97% — Adicionando trilha e efeitos
+[16:55:23] [PROGRESS] 99% — Validando arquivo exportado
+[16:55:23] [SUCCESS] Arquivo exportado com sucesso: Teste - Prologo - 5m_sonorizado_20261211_164758.mp3 (4.6 MB).
+[16:55:23] [SUCCESS] Processamento concluído em 07:25.
+[16:55:23] [PROGRESS] 100% — Processamento concluído

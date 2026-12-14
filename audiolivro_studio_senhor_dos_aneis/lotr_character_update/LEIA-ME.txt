@@ -1,0 +1,61 @@
+AUDIOLIVRO STUDIO — PERFIL NARRATIVO DE O SENHOR DOS ANÉIS
+=========================================================
+
+NOVIDADES
+---------
+- Perfil selecionável: Auto detectar obra, O Senhor dos Anéis ou Genérico.
+- Reconhecimento por transcrição de personagens e lugares da Terra-média.
+- Temas musicais originais sintetizados por local/personagem.
+- Efeitos ambientais sintetizados por cenário.
+- Suporte a arquivos próprios/licenciados de música e efeitos.
+- Mixagem inteligente preserva a narração e reduz a música durante a fala.
+
+IMPORTANTE SOBRE A IDENTIFICAÇÃO
+--------------------------------
+A identificação é feita por nomes e apelidos encontrados no texto reconhecido
+pelo Whisper. Não é reconhecimento de voz/ator e não é compreensão semântica
+perfeita. O relatório lista as ocorrências encontradas. Revise o resultado.
+
+DIREITOS AUTORAIS
+-----------------
+O texto da obra também é protegido: obtenha autorização para adaptar, narrar, distribuir ou monetizar o audiobook.
+
+O programa NÃO baixa, extrai nem inclui trilhas dos filmes do Senhor dos Anéis.
+As composições geradas pelo código são originais e não reproduzem a música de
+Howard Shore. O catálogo de recursos Web contém apenas links de referência.
+Confira a licença atual de cada arquivo e guarde comprovantes/licenças.
+
+INSTALAÇÃO WINDOWS
+------------------
+1. Instale Python 3.11.
+2. Abra PowerShell na pasta do projeto.
+3. Execute:
+   py -3.11 -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+   python -m pip install --upgrade pip
+   pip install -r requirements.txt
+   python audiolivro_studio.py
+4. Abra http://127.0.0.1:7860.
+
+TRILHAS PERSONALIZADAS
+----------------------
+Coloque WAV/FLAC na pasta trilhas_personalizadas. Nomes reconhecidos incluem:
+shire, bree, rivendell, lothlorien, fangorn, moria, rohan, isengard, gondor,
+mordor, mount_doom, dead_marshes, fellowship, wizard, elven, dwarven,
+ring_dark, calm, suspense, sad, action, happy, neutral e default.
+
+EFEITOS PERSONALIZADOS
+----------------------
+Coloque WAV/FLAC/OGG na pasta efeitos_personalizados. Nomes reconhecidos:
+birds, horse, cavern, fire, metal, magic, wind, bell, rain, thunder, door,
+steps e impact. O programa usa efeitos sintetizados quando não encontra um
+arquivo válido.
+
+PASTAS
+------
+- trilhas_personalizadas/: músicas de fundo licenciadas/autorais.
+- efeitos_personalizados/: efeitos sonoros licenciados/autorais.
+- audiolivros_sonorizados/: arquivos finais.
+- logs/: registros completos de execução.
+
+Não envie áudios, trilhas, efeitos e logs pessoais para o GitHub.

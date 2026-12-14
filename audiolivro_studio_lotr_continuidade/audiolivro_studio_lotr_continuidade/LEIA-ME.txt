@@ -1,0 +1,20 @@
+AUDIOLIVRO STUDIO — CONTINUIDADE DE CENAS
+
+1. Instale Python 3.11.
+2. Abra o PowerShell dentro desta pasta.
+3. Execute:
+   py -3.11 -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+   python -m pip install --upgrade pip
+   pip install -r requirements.txt
+   python audiolivro_studio.py
+4. Acesse http://127.0.0.1:7860.
+
+NOVIDADES:
+- O contexto de local/personagem continua ativo entre parágrafos e capítulos sem repetir os nomes.
+- Pausas longas não apagam a cena ativa.
+- Música padrão: 48% (controle de 0 a 100%).
+- Efeitos padrão: 75% (controle de 0 a 100%).
+- A narração original não recebe ganho.
+
+A identificação depende de nomes/aliases reconhecidos na transcrição. Revise o resultado quando houver mudanças de cena sem menção clara do local.

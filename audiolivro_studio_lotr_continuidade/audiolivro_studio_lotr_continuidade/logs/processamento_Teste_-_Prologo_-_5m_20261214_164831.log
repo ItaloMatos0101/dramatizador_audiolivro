@@ -1,0 +1,119 @@
+[16:48:31] [INFO] Sessão de processamento iniciada. Os registros completos serão salvos neste arquivo de log.
+[16:48:31] [INFO] Iniciando processamento de: Teste - Prologo - 5m.mp3
+[16:48:31] [INFO] Arquivo de entrada: MP3, 11.5 MB.
+[16:48:31] [INFO] Configurações: Whisper base; idioma Português; música 60%; efeitos 75%; saída MP3.
+[16:48:31] [INFO] Pasta de trilhas personalizadas: C:\Users\TI - CDL\Documents\Projeto CDL\dramatizador-audiolivro\audiolivro_studio_lotr_continuidade\audiolivro_studio_lotr_continuidade\trilhas_personalizadas.
+[16:48:31] [INFO] Perfil narrativo selecionado: O Senhor dos Anéis.
+[16:48:31] [INFO] Pasta de efeitos personalizados: C:\Users\TI - CDL\Documents\Projeto CDL\dramatizador-audiolivro\audiolivro_studio_lotr_continuidade\audiolivro_studio_lotr_continuidade\efeitos_personalizados.
+[16:48:31] [PROGRESS] 2% — Validando arquivo de áudio
+[16:48:31] [PROGRESS] 6% — Carregando reconhecimento de fala local
+[16:48:31] [INFO] Carregando o modelo Whisper base. Na primeira execução, os arquivos do modelo podem ser baixados.
+[16:48:33] [SUCCESS] Modelo Whisper base carregado e pronto.
+[16:48:42] [PROGRESS] 9% — Analisando e transcrevendo a narração
+[16:48:42] [INFO] Transcrição: aproximadamente 2% do áudio analisado (00:08 de 05:00).
+[16:48:42] [PROGRESS] 10% — Analisando e transcrevendo a narração
+[16:48:46] [PROGRESS] 11% — Analisando e transcrevendo a narração
+[16:48:46] [INFO] Transcrição: aproximadamente 10% do áudio analisado (00:32 de 05:00).
+[16:48:46] [PROGRESS] 12% — Analisando e transcrevendo a narração
+[16:48:52] [PROGRESS] 13% — Analisando e transcrevendo a narração
+[16:48:52] [INFO] Transcrição: aproximadamente 20% do áudio analisado (01:01 de 05:00).
+[16:48:52] [PROGRESS] 14% — Analisando e transcrevendo a narração
+[16:48:58] [PROGRESS] 16% — Analisando e transcrevendo a narração
+[16:48:58] [INFO] Transcrição: aproximadamente 31% do áudio analisado (01:35 de 05:00).
+[16:48:58] [PROGRESS] 17% — Analisando e transcrevendo a narração
+[16:49:04] [PROGRESS] 18% — Analisando e transcrevendo a narração
+[16:49:04] [PROGRESS] 19% — Analisando e transcrevendo a narração
+[16:49:04] [INFO] Transcrição: aproximadamente 41% do áudio analisado (02:04 de 05:00).
+[16:49:11] [PROGRESS] 20% — Analisando e transcrevendo a narração
+[16:49:11] [PROGRESS] 21% — Analisando e transcrevendo a narração
+[16:49:11] [INFO] Transcrição: aproximadamente 51% do áudio analisado (02:34 de 05:00).
+[16:49:16] [PROGRESS] 23% — Analisando e transcrevendo a narração
+[16:49:16] [PROGRESS] 24% — Analisando e transcrevendo a narração
+[16:49:16] [INFO] Transcrição: aproximadamente 61% do áudio analisado (03:06 de 05:00).
+[16:49:22] [PROGRESS] 25% — Analisando e transcrevendo a narração
+[16:49:22] [PROGRESS] 26% — Analisando e transcrevendo a narração
+[16:49:22] [INFO] Transcrição: aproximadamente 70% do áudio analisado (03:33 de 05:00).
+[16:49:29] [PROGRESS] 27% — Analisando e transcrevendo a narração
+[16:49:29] [PROGRESS] 29% — Analisando e transcrevendo a narração
+[16:49:35] [PROGRESS] 29% — Analisando e transcrevendo a narração
+[16:49:35] [INFO] Transcrição: aproximadamente 81% do áudio analisado (04:05 de 05:00).
+[16:49:35] [PROGRESS] 30% — Analisando e transcrevendo a narração
+[16:49:44] [PROGRESS] 31% — Analisando e transcrevendo a narração
+[16:49:44] [INFO] Transcrição: aproximadamente 92% do áudio analisado (04:37 de 05:00).
+[16:49:44] [PROGRESS] 33% — Analisando e transcrevendo a narração
+[16:49:47] [PROGRESS] 34% — Analisando e transcrevendo a narração
+[16:49:47] [SUCCESS] Transcrição concluída. Duração reconhecida: 05:00; 46 segmentos de fala.
+[16:49:47] [PROGRESS] 36% — Identificando cenas e oportunidades de efeitos
+[16:49:47] [INFO] Lendo propriedades técnicas do áudio para preparar a mixagem.
+[16:49:47] [INFO] Áudio decodificado: 44100 Hz, 2 canal(is).
+[16:49:48] [SUCCESS] Análise de cenas concluída: 4 evento(s) de efeito identificados e 2 ponto(s) de mudança musical.
+[16:49:48] [INFO] Entidades e registros de continuidade narrativa: 3 ocorrência(s).
+[16:49:48] [INFO] Entidade narrativa: 00:39 — Bilbo (menção explícita)
+[16:49:48] [INFO] Entidade narrativa: 04:10 — O Condado (menção explícita)
+[16:49:48] [INFO] Entidade narrativa: 04:18 — continuidade mantida em O Condado
+[16:49:48] [INFO] Efeitos identificados por tipo: pássaros da floresta: 4.
+[16:49:48] [PROGRESS] 40% — Mixando a trilha com a narração original
+[16:49:48] [INFO] Mixagem revisada: música em nível mais alto, ducking moderado durante a fala e efeitos quase sem atenuação.
+[16:49:48] [INFO] O ganho da narração original não é alterado. Um limitador de segurança atua apenas se a soma atingir clipping.
+[16:50:12] [PROGRESS] 40% — Adicionando trilha e efeitos
+[16:50:12] [PROGRESS] 41% — Adicionando trilha e efeitos
+[16:50:12] [PROGRESS] 42% — Adicionando trilha e efeitos
+[16:50:13] [PROGRESS] 43% — Adicionando trilha e efeitos
+[16:50:13] [PROGRESS] 44% — Adicionando trilha e efeitos
+[16:50:13] [PROGRESS] 45% — Adicionando trilha e efeitos
+[16:50:13] [PROGRESS] 46% — Adicionando trilha e efeitos
+[16:50:14] [PROGRESS] 47% — Adicionando trilha e efeitos
+[16:50:14] [PROGRESS] 48% — Adicionando trilha e efeitos
+[16:50:14] [PROGRESS] 49% — Adicionando trilha e efeitos
+[16:50:15] [PROGRESS] 50% — Adicionando trilha e efeitos
+[16:50:15] [PROGRESS] 51% — Adicionando trilha e efeitos
+[16:50:15] [PROGRESS] 52% — Adicionando trilha e efeitos
+[16:50:15] [PROGRESS] 53% — Adicionando trilha e efeitos
+[16:50:16] [PROGRESS] 54% — Adicionando trilha e efeitos
+[16:50:16] [PROGRESS] 55% — Adicionando trilha e efeitos
+[16:50:16] [PROGRESS] 56% — Adicionando trilha e efeitos
+[16:50:17] [PROGRESS] 57% — Adicionando trilha e efeitos
+[16:50:17] [PROGRESS] 58% — Adicionando trilha e efeitos
+[16:50:17] [PROGRESS] 59% — Adicionando trilha e efeitos
+[16:50:17] [PROGRESS] 60% — Adicionando trilha e efeitos
+[16:50:18] [PROGRESS] 61% — Adicionando trilha e efeitos
+[16:50:18] [PROGRESS] 62% — Adicionando trilha e efeitos
+[16:50:18] [PROGRESS] 63% — Adicionando trilha e efeitos
+[16:50:19] [PROGRESS] 64% — Adicionando trilha e efeitos
+[16:50:19] [PROGRESS] 65% — Adicionando trilha e efeitos
+[16:50:19] [PROGRESS] 66% — Adicionando trilha e efeitos
+[16:50:19] [PROGRESS] 67% — Adicionando trilha e efeitos
+[16:50:20] [PROGRESS] 68% — Adicionando trilha e efeitos
+[16:50:20] [PROGRESS] 69% — Adicionando trilha e efeitos
+[16:50:20] [PROGRESS] 70% — Adicionando trilha e efeitos
+[16:50:21] [PROGRESS] 71% — Adicionando trilha e efeitos
+[16:50:21] [PROGRESS] 72% — Adicionando trilha e efeitos
+[16:50:21] [PROGRESS] 73% — Adicionando trilha e efeitos
+[16:50:21] [PROGRESS] 74% — Adicionando trilha e efeitos
+[16:50:22] [PROGRESS] 75% — Adicionando trilha e efeitos
+[16:50:22] [PROGRESS] 76% — Adicionando trilha e efeitos
+[16:50:22] [PROGRESS] 77% — Adicionando trilha e efeitos
+[16:50:23] [PROGRESS] 78% — Adicionando trilha e efeitos
+[16:50:23] [PROGRESS] 79% — Adicionando trilha e efeitos
+[16:50:23] [PROGRESS] 80% — Adicionando trilha e efeitos
+[16:50:23] [PROGRESS] 81% — Adicionando trilha e efeitos
+[16:50:24] [PROGRESS] 82% — Adicionando trilha e efeitos
+[16:50:24] [PROGRESS] 83% — Adicionando trilha e efeitos
+[16:50:24] [PROGRESS] 84% — Adicionando trilha e efeitos
+[16:50:25] [PROGRESS] 85% — Adicionando trilha e efeitos
+[16:50:25] [PROGRESS] 86% — Adicionando trilha e efeitos
+[16:50:25] [PROGRESS] 87% — Adicionando trilha e efeitos
+[16:50:25] [PROGRESS] 88% — Adicionando trilha e efeitos
+[16:50:26] [PROGRESS] 89% — Adicionando trilha e efeitos
+[16:50:26] [PROGRESS] 90% — Adicionando trilha e efeitos
+[16:50:26] [PROGRESS] 91% — Adicionando trilha e efeitos
+[16:50:27] [PROGRESS] 92% — Adicionando trilha e efeitos
+[16:50:27] [PROGRESS] 93% — Adicionando trilha e efeitos
+[16:50:27] [PROGRESS] 94% — Adicionando trilha e efeitos
+[16:50:27] [PROGRESS] 95% — Adicionando trilha e efeitos
+[16:50:28] [PROGRESS] 96% — Adicionando trilha e efeitos
+[16:50:28] [PROGRESS] 97% — Adicionando trilha e efeitos
+[16:50:29] [PROGRESS] 99% — Validando arquivo exportado
+[16:50:29] [ERROR] Falha durante o processamento: name 'context_carry_count' is not defined
+[16:50:29] [ERROR] A execução foi interrompida. Consulte o log completo para detalhes técnicos.
+[16:50:29] [ERROR] Traceback (most recent call last): |   File "C:\Users\TI - CDL\Documents\Projeto CDL\dramatizador-audiolivro\audiolivro_studio_lotr_continuidade\audiolivro_studio_lotr_continuidade\audiolivro_studio.py", line 1328, in worker |     output_path, report = process_audio( |                           ^^^^^^^^^^^^^^ |   File "C:\Users\TI - CDL\Documents\Projeto CDL\dramatizador-audiolivro\audiolivro_studio_lotr_continuidade\audiolivro_studio_lotr_continuidade\audiolivro_studio.py", line 1278, in process_audio |     f"Continuidade de cena mantida em {context_carry_count} segmento(s)/transição(ões) sem nova menção explícita.", |                                        ^^^^^^^^^^^^^^^^^^^ | NameError: name 'context_carry_count' is not defined

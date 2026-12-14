@@ -1,0 +1,1 @@
+Adicione aqui somente trilhas de áudio próprias ou licenciadas. Use os nomes calm, suspense, sad, action, happy, neutral ou default (WAV/FLAC recomendado). Os arquivos de áudio são ignorados pelo Git.

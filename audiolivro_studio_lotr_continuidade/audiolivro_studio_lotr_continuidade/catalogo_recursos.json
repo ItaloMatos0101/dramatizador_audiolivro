@@ -1,0 +1,90 @@
+{
+  "obra": "O Senhor dos Anéis",
+  "pesquisa_em": "2026-12-14",
+  "nota": "Referências para download manual. Nenhum áudio de terceiros está incluído neste pacote. Verifique a licença vigente e condições de distribuição de audiobook.",
+  "musicas": [
+    {
+      "tema": "shire",
+      "arquivo": "shire.wav",
+      "titulo": "Medieval Ambient",
+      "autor": "DeusLower",
+      "url": "https://pixabay.com/music/ambient-medieval-ambient-236809/",
+      "licenca_indicada_na_pesquisa": "Pixabay Content License"
+    },
+    {
+      "tema": "rivendell/lothlorien",
+      "arquivo": "rivendell.wav",
+      "titulo": "Fantasy",
+      "autor": "Ebunny",
+      "url": "https://pixabay.com/music/main-title-fantasy-354183/",
+      "licenca_indicada_na_pesquisa": "Pixabay Content License"
+    },
+    {
+      "tema": "rohan/gondor",
+      "arquivo": "rohan.wav",
+      "titulo": "Orchestra Fantasy",
+      "autor": "LiteSaturation",
+      "url": "https://pixabay.com/music/main-title-orchestra-fantasy-111168/",
+      "licenca_indicada_na_pesquisa": "Pixabay Content License"
+    },
+    {
+      "tema": "moria/isengard",
+      "arquivo": "moria.wav",
+      "titulo": "Ominous Dark Medieval Fantasy Song",
+      "autor": "Montogoronto",
+      "url": "https://pixabay.com/music/mystery-ominousdark-medievalfantasy-song-309510/",
+      "licenca_indicada_na_pesquisa": "Pixabay Content License"
+    },
+    {
+      "tema": "mordor",
+      "arquivo": "mordor.wav",
+      "titulo": "Ominous Dark Medieval Fantasy Song",
+      "autor": "Montogoronto",
+      "url": "https://pixabay.com/music/mystery-ominousdark-medievalfantasy-song-309510/",
+      "licenca_indicada_na_pesquisa": "Pixabay Content License"
+    },
+    {
+      "tema": "fellowship",
+      "arquivo": "fellowship.wav",
+      "titulo": "Fantasy Cinematic Background - Mythic World",
+      "autor": "OpenMindAudio",
+      "url": "https://pixabay.com/music/adventure-fantasy-cinematic-background-mythic-world-469173/",
+      "licenca_indicada_na_pesquisa": "Pixabay Content License"
+    }
+  ],
+  "efeitos": [
+    {
+      "arquivo": "birds.wav",
+      "titulo": "Forest, birds",
+      "autor": "Dany_photo",
+      "url": "https://pixabay.com/sound-effects/nature-forestbirds-319791/",
+      "uso": "Condado/Fangorn",
+      "licenca_indicada_na_pesquisa": "Pixabay Content License"
+    },
+    {
+      "arquivo": "horse.wav",
+      "titulo": "Horse Galloping SFX",
+      "autor": "DRAGON-STUDIO",
+      "url": "https://pixabay.com/sound-effects/nature-horse-galloping-sfx-339726/",
+      "uso": "Rohan",
+      "licenca_indicada_na_pesquisa": "Pixabay Content License"
+    },
+    {
+      "arquivo": "wind.wav",
+      "titulo": "Wind ambience",
+      "autor": "haniebal",
+      "url": "https://pixabay.com/sound-effects/nature-wind-ambience-14720/",
+      "uso": "Pântanos/montanhas",
+      "licenca_indicada_na_pesquisa": "Pixabay Content License"
+    },
+    {
+      "arquivo": "metal.wav",
+      "titulo": "Sword Clash/Hit",
+      "autor": "DRAGON-STUDIO",
+      "url": "https://pixabay.com/sound-effects/film-special-effects-sword-clashhit-393837/",
+      "uso": "Batalhas",
+      "licenca_indicada_na_pesquisa": "Pixabay Content License"
+    }
+  ],
+  "licenca": "https://pixabay.com/service/license-summary/"
+}
