@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+logs/*.log
+audiolivros_sonorizados/*
+!audiolivros_sonorizados/previas/

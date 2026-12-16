@@ -1,0 +1,23 @@
+[15:57:05] [INFO] Sessão de processamento iniciada. Os registros completos serão salvos neste arquivo de log.
+[15:57:05] [INFO] Iniciando processamento de: Senhor dos Aneis - A Sociedade do Anel (Parte 1 - CAP 5...).mp3
+[15:57:05] [INFO] Arquivo de entrada: MP3, 547.2 MB.
+[15:57:05] [INFO] Configurações: Whisper small; idioma Português; música 55%; efeitos 75%; saída MP3.
+[15:57:05] [INFO] Pasta de trilhas personalizadas: C:\Users\TI - CDL\Documents\Projeto CDL\dramatizador-audiolivro\audiolivro_studio_lotr_continuidade\audiolivro_studio_lotr_continuidade\trilhas_personalizadas.
+[15:57:05] [INFO] Perfil narrativo selecionado: O Senhor dos Anéis.
+[15:57:05] [INFO] Pasta de efeitos personalizados: C:\Users\TI - CDL\Documents\Projeto CDL\dramatizador-audiolivro\audiolivro_studio_lotr_continuidade\audiolivro_studio_lotr_continuidade\efeitos_personalizados.
+[15:57:05] [PROGRESS] 2% — Validando arquivo de áudio
+[15:57:05] [PROGRESS] 6% — Carregando reconhecimento de fala local
+[15:57:05] [INFO] Carregando o modelo Whisper small. Na primeira execução, os arquivos do modelo podem ser baixados.
+[15:57:15] [SUCCESS] Modelo Whisper small carregado e pronto.
+[16:02:33] [PROGRESS] 8% — Analisando e transcrevendo a narração
+[16:02:33] [INFO] Transcrição: aproximadamente 0% do áudio analisado (00:08 de 239:05).
+[16:02:49] [PROGRESS] 8% — Analisando e transcrevendo a narração
+[16:03:05] [PROGRESS] 8% — Analisando e transcrevendo a narração
+[16:03:22] [PROGRESS] 8% — Analisando e transcrevendo a narração
+[16:03:43] [PROGRESS] 8% — Analisando e transcrevendo a narração
+[16:04:02] [PROGRESS] 8% — Analisando e transcrevendo a narração
+[16:04:19] [PROGRESS] 8% — Analisando e transcrevendo a narração
+[16:04:34] [PROGRESS] 8% — Analisando e transcrevendo a narração
+[16:04:51] [PROGRESS] 8% — Analisando e transcrevendo a narração
+[16:05:06] [PROGRESS] 8% — Analisando e transcrevendo a narração
+[16:05:12] [PROGRESS] 8% — Analisando e transcrevendo a narração

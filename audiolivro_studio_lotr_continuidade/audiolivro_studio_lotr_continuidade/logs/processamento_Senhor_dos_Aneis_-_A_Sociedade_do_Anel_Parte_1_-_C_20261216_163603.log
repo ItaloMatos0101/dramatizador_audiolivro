@@ -1,0 +1,11 @@
+[16:36:03] [INFO] Sessão de processamento iniciada. Os registros completos serão salvos neste arquivo de log.
+[16:36:03] [INFO] Iniciando processamento de: Senhor dos Aneis - A Sociedade do Anel (Parte 1 - CAP 5...).mp3
+[16:36:03] [INFO] Arquivo de entrada: MP3, 547.2 MB.
+[16:36:03] [INFO] Configurações: Whisper base; idioma Português; música 55%; efeitos 75%; saída MP3.
+[16:36:03] [INFO] Pasta de trilhas personalizadas: C:\Users\TI - CDL\Documents\Projeto CDL\dramatizador-audiolivro\audiolivro_studio_lotr_continuidade\audiolivro_studio_lotr_continuidade\trilhas_personalizadas.
+[16:36:03] [INFO] Perfil narrativo selecionado: O Senhor dos Anéis.
+[16:36:03] [INFO] Pasta de efeitos personalizados: C:\Users\TI - CDL\Documents\Projeto CDL\dramatizador-audiolivro\audiolivro_studio_lotr_continuidade\audiolivro_studio_lotr_continuidade\efeitos_personalizados.
+[16:36:03] [PROGRESS] 2% — Validando arquivo de áudio
+[16:36:03] [PROGRESS] 6% — Carregando reconhecimento de fala local
+[16:36:03] [INFO] Carregando o modelo Whisper base. Na primeira execução, os arquivos do modelo podem ser baixados.
+[16:36:06] [SUCCESS] Modelo Whisper base carregado e pronto.

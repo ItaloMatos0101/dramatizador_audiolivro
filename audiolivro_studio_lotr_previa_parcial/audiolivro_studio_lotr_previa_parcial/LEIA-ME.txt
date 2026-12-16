@@ -1,0 +1,22 @@
+AUDIOLIVRO STUDIO — PRÉVIAS PARCIAIS
+
+Novidade:
+- Durante a mixagem, o programa exporta uma prévia WAV a cada 45 segundos de áudio processado.
+- A interface mostra o trecho mais recente na seção "Prévia do áudio já sonorizado".
+- Você pode reproduzir esse trecho enquanto os próximos segmentos continuam sendo processados.
+- As prévias ficam em audiolivros_sonorizados/previas/<nome>_<data>/.
+- O arquivo final completo continua sendo gerado normalmente ao término.
+
+Importante:
+- A transcrição/análise acontece antes da mixagem; por isso, a primeira prévia aparece quando a etapa de mixagem começa.
+- A prévia é o último segmento concluído (aproximadamente 45 segundos), não uma cópia cumulativa do livro inteiro.
+- Os arquivos WAV de prévia ocupam espaço adicional no disco.
+
+Instalação no Windows (Python 3.11):
+  py -3.11 -m venv .venv
+  .\.venv\Scripts\Activate.ps1
+  python -m pip install --upgrade pip
+  pip install -r requirements.txt
+  python audiolivro_studio.py
+
+Acesse: http://127.0.0.1:7860

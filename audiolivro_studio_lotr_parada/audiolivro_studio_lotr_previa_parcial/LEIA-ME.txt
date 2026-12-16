@@ -1,0 +1,11 @@
+AUDIOLIVRO STUDIO — VERSÃO COM BOTÃO DE PARADA
+
+Para iniciar:
+  .\.venv\Scripts\Activate.ps1
+  python audiolivro_studio.py
+
+Na interface, clique em "Parar dramatização" para solicitar a interrupção.
+A parada ocorre de forma cooperativa no próximo segmento de transcrição ou bloco de mixagem.
+O arquivo final incompleto é descartado; os logs são mantidos na pasta logs.
+
+Leia README.md para instalação e demais instruções.
